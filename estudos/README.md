@@ -14,10 +14,10 @@ Rodar todos os testes no terminal (Maven do IntelliJ) ou pelo painel Maven › L
 
 | # | Pattern | Categoria | Status |
 |---|---|---|---|
-| 1 | Strategy | Comportamental | 🟡 em andamento |
+| 1 | Strategy | Comportamental | 🟡 Parte 1 ok; faltam Partes 2 e 3 |
 | 2 | Factory Method | Criacional | ⬜ |
 | 3 | Builder | Criacional | ⬜ |
-| 4 | Singleton (e por que evitar) | Criacional | ⬜ |
+| 4 | Singleton (e por que evitar) | Criacional | 🟡 em andamento |
 | 5 | Adapter | Estrutural | ⬜ |
 | 6 | Decorator | Estrutural | ⬜ |
 | 7 | Facade | Estrutural | ⬜ |
